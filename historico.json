@@ -234,5 +234,27 @@
     "horario": "10:00",
     "foto": "fotos/galoes-agua-estoque-sem-marca.jpg",
     "status": "falhou: limite do Metricool; enviado ao Gabriel para postar à mão"
+  },
+  {
+    "data": "2026-11-29",
+    "formato": "story-video",
+    "pilar": "Domingo aberto",
+    "headline": "DOMINGO TEM RECARGA",
+    "gancho": "Data/rotina: Domingo tem recarga (7h às 13h)",
+    "evento": null,
+    "metricool_id": null,
+    "publicado_automatico": false,
+    "status": "manual (limite do Metricool)"
+  },
+  {
+    "data": "2026-11-30",
+    "formato": "post",
+    "pilar": "Entrega e atendimento",
+    "headline": "ENTREGA DE GÁS EM CASTANHAL",
+    "gancho": "Benefício: Precisa de entrega de gás em Castanhal? A gente leva!",
+    "evento": null,
+    "metricool_id": null,
+    "publicado_automatico": false,
+    "status": "manual (limite do Metricool)"
   }
 ]

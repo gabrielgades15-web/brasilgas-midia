@@ -139,5 +139,5 @@ Antes de agendar, olhe a imagem final como o Gabriel olharia e responda SIM a to
 - [ ] **A informação principal está grande?** Se a peça existe para informar horário ou endereço, essa informação é o destaque da arte (quadros grandes com `CARTOES`), não uma linha pequena embaixo da foto.
 - [ ] **Sem repetição boba:** a mesma expressão não aparece no título e no selo (ex.: "Gás do Povo" duas vezes).
 - [ ] **Texto cabe no lugar:** selo, faixa e quadros sem palavra saindo da forma; nenhuma palavra sozinha numa linha.
-- [ ] **Nada de preço em segundo plano:** quadro de preços da fachada, plaquinha ou anotação na foto → desfocar antes de usar.
+- [ ] **Nada de preço em segundo plano:** quadro de preços, plaquinha ou anotação na foto → CORTAR fora no recorte. **Nunca borrão visível no produto** (28/11: galões borrados pareceram "produto criminoso"); se não der para cortar, troque de foto ou use ilustração.
 Na dúvida entre duas opções, escolha a mais simples e clara. Peça que você mesmo acharia "mais ou menos" não sai: refaça.
