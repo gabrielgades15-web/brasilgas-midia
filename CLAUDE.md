@@ -17,6 +17,16 @@ Leia `aprendizados.md` antes de produzir. Ele guarda o que aprendemos com o Gabr
 ## Skill obrigatória
 Antes de produzir qualquer peça, leia `skills/brasilgas-conteudo/SKILL.md` (ou use a skill `brasilgas-conteudo`, se estiver listada) e siga o método dela, incluindo a seção 0: usar as skills dos plugins Marketing e Social Media Skills quando estiverem disponíveis.
 
+## LIMITE DO METRICOOL — calendário reduzido (decidido pelo Gabriel em 28/11/2026) — VALE ACIMA DO FLUXO DIÁRIO
+- O plano do Metricool publica no máximo 20 peças por mês, contando Instagram E Google (cada rede conta 1). Em novembro o limite estourou em 27/11 às 10h (15 do Instagram + 5 do Google): post, reel e stories de 27/11 e o story de 28/11 falharam com "You have reached your Metricool account limit". Supomos que zera no dia 1º de cada mês (confirmar na 1ª execução de dezembro).
+- Teto da tarefa: 18 publicações por mês (2 de folga). Antes de agendar, contar no getScheduledPosts (do dia 1º até o fim do mês) as peças PUBLISHED ou PENDING de instagram e gmb, mais as que vão ser agendadas. Se passar de 18, não agendar: produzir a arte, a legenda e o alt e mandar os links no resumo para o Gabriel postar à mão.
+- Base da semana (3 peças no Instagram): terça REEL, quinta POST, sábado STORY. Nos outros dias a tarefa não produz nada (só números e registro) e não manda notificação, a não ser que algo tenha falhado.
+- Google: só 2 por mês (1ª e 3ª quinta, mesmo tema do post) + o post de Natal.
+- Datas do calendário SUBSTITUEM a peça da semana mais próxima, não somam. Máximo de 1 peça por dia.
+- Plano de dezembro/2026 (17 publicações): 01 ter reel · 03 qui post + Google · 05 sáb story · 08 ter reel · 10 qui post · 12 sáb story · 15 ter reel · 17 qui post + Google · 18 sex carrossel Natal (D-7) · 23 qua post Natal (D-2) + Google · 24 qui story Natal (D-1) · 25 sex story Natal (D0, feriado 7h–13h) · 29 ter post Réveillon (D-3) · 31 qui story Réveillon (D-1). Não entram: reel de 22/12, story de 19 e 26/12. O story D0 do Réveillon (01/01) já conta no limite de janeiro.
+- Stories extras que o Gabriel quiser postar à mão não contam no limite (não passam pelo Metricool).
+- Vale até o Gabriel fazer upgrade do plano; aí volta o ritmo antigo (pauta.json).
+
 ## Fluxo diário (prévia na véspera, decidido pelo Gabriel em 23/11/2026)
 A tarefa roda às 20h34 (America/Belem) e produz as peças de AMANHÃ. Elas entram no Metricool já agendadas (publicam sozinhas no horário); o Gabriel vê a prévia à noite e pode editar ou apagar até a hora de publicar.
 1. Data-alvo = amanhã (fuso America/Belem). Ler `calendario.json` (janelas que vencem na data-alvo), depois `plano-semana.json` (se existir e cobrir a data-alvo), depois `pauta.json` e `banco-de-pautas.json`. Evitar repetir manchete dos últimos 14 dias (`historico.json`).

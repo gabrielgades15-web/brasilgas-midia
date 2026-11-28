@@ -230,8 +230,9 @@
     "gancho": "Dor do momento: Acabou a água? A gente leva",
     "evento": null,
     "metricool_id": 444988345,
-    "publicado_automatico": true,
+    "publicado_automatico": false,
     "horario": "10:00",
-    "foto": "fotos/galoes-agua-estoque-sem-marca.jpg"
+    "foto": "fotos/galoes-agua-estoque-sem-marca.jpg",
+    "status": "falhou: limite do Metricool; enviado ao Gabriel para postar à mão"
   }
 ]
