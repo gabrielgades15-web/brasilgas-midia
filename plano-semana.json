@@ -1,0 +1,39 @@
+{
+  "semana": "2026-11-30 a 2026-12-06",
+  "gerado_em": "2026-11-29T20:40-03:00",
+  "metodo": "5 (planejamento por restrições) + limite do Metricool (ter reel, qui post, sáb story; Google 1ª e 3ª quinta)",
+  "contagem_dezembro_prevista": "3 nesta semana (01 reel, 03 post IG, 03 Google) + 05 story = 4 de 17",
+  "dias": {
+    "2026-11-30": {"formato": "nenhum", "obs": "segunda fora da base; post 'ENTREGA DE GÁS EM CASTANHAL' já feito para o Gabriel postar à mão (limite de novembro estourado)"},
+    "2026-12-01": {
+      "formato": "reel", "pilar": "Problema/descoberta", "objetivo": "descoberta (alcançar quem não segue)",
+      "headline": "ACABOU O GÁS NO ALMOÇO?",
+      "roteiro": "Cena 1 (gancho, diz GÁS): 'Acabou o gás no meio do almoço?' sobre p13-rotulo-recuo.mp4 · Cena 2: 'Chama no WhatsApp' · Cena 3: entregador-saindo-loja.mp4 a partir de 3,5 s (cortar o quadro de preços) 'A gente leva sua recarga Paragás' · Cena 4: botão (91) 98222 7035",
+      "midia": "vídeos reais (prioridade sobre Motion Reel); textos fora da faixa inferior de ~430 px",
+      "cta": "Peça sua recarga no WhatsApp", "indicador": "alcance e views de reels",
+      "banco": "ACABOU O GÁS NO ALMOÇO? (reel, nota 4)", "horario": "melhor hora do Metricool entre 11h e 12h (teste)"
+    },
+    "2026-12-02": {"formato": "nenhum"},
+    "2026-12-03": {
+      "formato": "carrossel (conta como 1 post) + Google", "pilar": "Gás do Povo / autoridade", "objetivo": "educação + conversão",
+      "headline": "GÁS DO POVO EM 3 PASSOS",
+      "roteiro": "Slide 1 gancho 'Tem Gás do Povo? Use aqui' · 2-4 passos do atendimento · 5 CTA WhatsApp. Usar SÓ passos confirmados (claude/funcionamento-e-funil.md, analise-conversas-whatsapp.md); não inventar taxa, prazo nem regra do programa. Se os passos não estiverem confirmados, trocar por 'QUANTO DURA UM P13?'",
+      "midia": "fachada-frente-gas-do-povo.jpg (capa) e entregador-moto-recorte.jpg (último slide)",
+      "google": "1ª quinta do mês: mesmo tema, texto sem hashtags, com Castanhal, entrega, Gás do Povo, WhatsApp e horário",
+      "cta": "Chama no WhatsApp com seu Gás do Povo", "indicador": "salvamentos e compartilhamentos",
+      "banco": "GÁS DO POVO EM 3 PASSOS (carrossel, nota 5)"
+    },
+    "2026-12-04": {"formato": "nenhum"},
+    "2026-12-05": {
+      "formato": "story em vídeo", "pilar": "Rotina / conversão", "objetivo": "conversão antes do domingo",
+      "headline": "NÃO DEIXE PRA ÚLTIMA HORA",
+      "roteiro": "Kicker 'FIM DE SEMANA' · L1 'NÃO DEIXE' L2 'PRA ÚLTIMA HORA' · CTA_SUB 'peça sua recarga hoje'; horário de domingo (7h–13h) só no alt",
+      "midia": "fachada-paragas-vertical.jpg", "cta": "WhatsApp", "indicador": "alcance de stories",
+      "banco": "NÃO DEIXE PRA ÚLTIMA HORA (story, nota 3)", "horario": "melhor hora entre 9h e 12h", "destaque": "Horário"
+    },
+    "2026-12-06": {"formato": "nenhum", "obs": "1º domingo de dezembro: rodar métodos 1 e 2 (auditoria + banco de pautas), completar calendário de 2027 e planejar 07–13/12"}
+  },
+  "reaproveitamento": "carrossel de 03/12 vira o post do Google do mesmo dia; reel de 01/12 pode virar story manual do Gabriel (fora do limite)",
+  "equilibrio": {"descoberta": "01/12", "educacao_autoridade": "03/12", "conversao": "05/12"},
+  "foto_real": "3 de 3 peças"
+}
