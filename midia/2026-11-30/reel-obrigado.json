@@ -1,0 +1,44 @@
+[
+ {
+  "KICKER": "Recarga de gás em Castanhal",
+  "L1": "Obrigado",
+  "L2": "pela confiança!",
+  "T_SIZE": 130,
+  "FOTO": "fotos/estoque-p13-topo-horizontal.jpg",
+  "FOTO_POS": "50% 50%",
+  "INFO": [
+   "Cada recarga é uma casa",
+   "com o almoço garantido."
+  ],
+  "CTA_SUB": "obrigado pela preferência",
+  "TICKER": "OBRIGADO, CASTANHAL > RECARGA PARAGÁS > BRASILGAS"
+ },
+ {
+  "KICKER": "Revenda autorizada Paragás",
+  "L1": "Loja de",
+  "L2": "verdade",
+  "T_SIZE": 150,
+  "FOTO": "fotos/fachada-paragas-vertical.jpg",
+  "FOTO_POS": "50% 40%",
+  "INFO": [
+   "Alameda Padre Rolim, 139.",
+   "Gás do Povo aceito aqui."
+  ],
+  "CTA_SUB": "obrigado pela preferência",
+  "TICKER": "OBRIGADO, CASTANHAL > RECARGA PARAGÁS > BRASILGAS"
+ },
+ {
+  "KICKER": "Gás P13 e água 20L",
+  "L1": "Seguimos",
+  "L2": "com você",
+  "T_SIZE": 150,
+  "FOTO": "fotos/entregador-moto-recorte.jpg",
+  "FOTO_POS": "50% 38%",
+  "INFO": [
+   "Hoje até as 20h.",
+   "A gente leva até a sua casa."
+  ],
+  "CTA_SUB": "peça sua recarga",
+  "TICKER": "OBRIGADO, CASTANHAL > RECARGA PARAGÁS > BRASILGAS"
+ }
+]
