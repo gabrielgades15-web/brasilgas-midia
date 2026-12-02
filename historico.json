@@ -292,5 +292,16 @@
   "publicado_automatico": false,
   "horario": "20:00",
   "status": "manual (pedido do Gabriel; tarefa pausada pelo limite do Metricool)"
+ },
+ {
+  "data": "2026-12-02",
+  "formato": "reel",
+  "pilar": "Problema/descoberta",
+  "headline": "ACABOU O GÁS? (vídeos reais)",
+  "gancho": "Acabou o gás? A gente leva sua recarga",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel; tarefa pausada)"
  }
 ]

@@ -1,0 +1,38 @@
+[
+ {
+  "VIDEO": "fotos/videos/p13-rotulo-recuo.mp4",
+  "DUR": 4.8,
+  "KICKER": "Recarga de gás em Castanhal",
+  "L1": "Acabou",
+  "L2": "o gás?",
+  "CTA_SUB": "chame no WhatsApp"
+ },
+ {
+  "VIDEO": "fotos/videos/p13-lacre-topo.mp4",
+  "DUR": 4.8,
+  "KICKER": "Revenda autorizada Paragás",
+  "L1": "Recarga",
+  "L2": "original",
+  "T_SIZE": 170,
+  "CTA_SUB": "botijão lacrado"
+ },
+ {
+  "VIDEO": "fotos/videos/entregador-saindo-loja.mp4",
+  "DUR": 5.8,
+  "CROP": "820:1458:0:0",
+  "TOPO": false,
+  "KICK_Y": 800,
+  "KICKER": "A gente leva até você",
+  "CTA": false
+ },
+ {
+  "CARTAO": {
+   "KICKER": "Entrega em Castanhal",
+   "L1": "Peça sua",
+   "L2": "recarga",
+   "CTA_SUB": "peça no WhatsApp",
+   "TICKER": "RECARGA PARAGÁS > ENTREGA EM CASTANHAL > BRASILGAS"
+  },
+  "DUR": 4
+ }
+]
