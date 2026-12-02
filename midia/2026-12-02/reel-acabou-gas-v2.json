@@ -1,0 +1,65 @@
+[
+ {
+  "VIDEO": "fotos/videos/p13-rotulo-recuo.mp4",
+  "INI": 1.0,
+  "LENTO": 1.3,
+  "DUR": 4.5,
+  "LOGO": true,
+  "KICKER": "Recarga de gás em Castanhal",
+  "L1": "Acabou",
+  "L2": "o gás?",
+  "CTA": false,
+  "TRANS": "slideup"
+ },
+ {
+  "FOTO": "fotos/estoque-p13-ceu-azul.jpg",
+  "PAN": [
+   0.15,
+   0.35,
+   0.6,
+   0.35
+  ],
+  "ZOOM": 1.1,
+  "DUR": 3.8,
+  "KICKER": "Revenda autorizada Paragás",
+  "KICK_Y": 230,
+  "L1": "Recarga",
+  "L2": "original",
+  "T_SIZE": 170,
+  "INFO": "Botijão lacrado, do jeito certo.",
+  "CTA": false,
+  "TRANS": "smoothleft"
+ },
+ {
+  "VIDEO": "fotos/videos/entregador-saindo-loja.mp4",
+  "INI": 0,
+  "DUR": 5.6,
+  "CROP": "820:1458:0:0",
+  "KICKER": "Entrega em Castanhal",
+  "KICK_Y": 760,
+  "L1": "A gente",
+  "L2": "leva!",
+  "T_SIZE": 150,
+  "SOMBRA": false,
+  "CTA": false,
+  "TRANS": "circleopen"
+ },
+ {
+  "FOTO": "fotos/fachada-paragas-vertical.jpg",
+  "PAN": [
+   0.5,
+   0.42,
+   0.5,
+   0.32
+  ],
+  "ZOOM": 1.1,
+  "DUR": 4.2,
+  "LOGO": true,
+  "KICKER": "Gás P13 e água 20L",
+  "L1": "Peça sua",
+  "L2": "recarga",
+  "T_SIZE": 160,
+  "CTA": true,
+  "CTA_SUB": "chame no WhatsApp"
+ }
+]
