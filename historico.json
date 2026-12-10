@@ -303,5 +303,45 @@
   "metricool_id": null,
   "publicado_automatico": false,
   "status": "manual (pedido do Gabriel; tarefa pausada)"
+ },
+ {
+  "data": "2026-12-10",
+  "formato": "post",
+  "pilar": "Oportunidade / comércio",
+  "headline": "SEU COMÉRCIO NÃO PODE PARAR",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel)"
+ },
+ {
+  "data": "2026-12-10",
+  "formato": "post",
+  "pilar": "Gás do Povo / autoridade",
+  "headline": "TEM GÁS DO POVO? USE AQUI!",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel)"
+ },
+ {
+  "data": "2026-12-10",
+  "formato": "reel",
+  "pilar": "Educação / problema",
+  "headline": "O GÁS VAI ACABAR? 3 SINAIS",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel)"
+ },
+ {
+  "data": "2026-12-10",
+  "formato": "story-video",
+  "pilar": "Conversão",
+  "headline": "NÃO DEIXE PRA ÚLTIMA HORA",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel)"
  }
 ]

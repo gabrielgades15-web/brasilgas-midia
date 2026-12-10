@@ -1,0 +1,7 @@
+POST "Seu comércio não pode parar" (feed): fundo preto com fumaça vermelha, logo Brasilgás Paragás, faixa amarela "Gás para comércio", título "Seu comércio não pode parar", foto do estoque de botijões P13 lacrados, texto "Recarga de gás P13 Paragás com entrega em Castanhal", botão WhatsApp (91) 98222 7035 "peça a recarga do seu negócio".
+
+POST "Tem Gás do Povo? Use aqui!" (feed): faixa "Revenda credenciada", foto do entregador sorrindo na moto em frente à loja, texto "Chame no WhatsApp que a gente explica tudo e leva até você", botão WhatsApp (91) 98222 7035.
+
+REEL "O gás vai acabar? 3 sinais" (20 s, imagens reais dessaturadas e textos animados): estoque de P13 "3 sinais pra ficar de olho · O gás vai acabar?"; "Sinal 1 · Chama fraca"; "Sinal 2 · Botijão leve"; fachada com cartaz Gás do Povo "Sinal 3 · Faz tempo da troca"; entregador saindo da loja "Viu algum sinal? A gente leva!"; letreiro Paragás "Peça sua recarga" + botão WhatsApp.
+
+STORY "Não deixe pra última hora" (vídeo 5 s): letreiro PARAGÁS da loja, faixa "Fim de semana", "Peça sua recarga de gás hoje. Atendimento até as 20h.", botão WhatsApp.

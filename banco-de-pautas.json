@@ -46,7 +46,8 @@
    "formato": "story",
    "origem": "hipótese",
    "nota": 3,
-   "usada": false
+   "usada": true,
+   "usada_em": "2026-12-10"
   },
   {
    "categoria": "ERROS",
@@ -65,7 +66,8 @@
    "formato": "post",
    "origem": "demanda comprovada (pedidos de padaria/comércio)",
    "nota": 4,
-   "usada": false
+   "usada": true,
+   "usada_em": "2026-12-10"
   },
   {
    "categoria": "OPORTUNIDADES",
@@ -93,7 +95,8 @@
    "formato": "carrossel",
    "origem": "hipótese",
    "nota": 4,
-   "usada": false
+   "usada": true,
+   "usada_em": "2026-12-10"
   }
  ]
 }
