@@ -343,5 +343,16 @@
   "metricool_id": null,
   "publicado_automatico": false,
   "status": "manual (pedido do Gabriel)"
+ },
+ {
+  "data": "2026-12-14",
+  "formato": "post",
+  "pilar": "Interação / Natal",
+  "headline": "QUAL PRATO NÃO PODE FALTAR? (enquete A-D)",
+  "gancho": "Pergunta com opções para comentar",
+  "evento": null,
+  "metricool_id": null,
+  "publicado_automatico": false,
+  "status": "manual (pedido do Gabriel)"
  }
 ]

@@ -18,6 +18,7 @@ Spec (JSON):
   FOTO_POS enquadramento da foto no quadro (CSS object-position)  ex.: "50% 40%"
   INFO     lista de 1 a 3 linhas curtas em branco abaixo da foto (destaques: endereço, horário)
   CARTOES  lista de [rótulo, valor] em quadros grandes no lugar do produto (ex.: horário)
+  OPCOES   enquete: lista de [letra, opção] em linhas com letra num círculo amarelo (ex.: [["A","Maniçoba"]])
   T_SIZE   tamanho máximo do título (padrão 200 no story, 130 no feed)
 
 Uso:
@@ -73,7 +74,7 @@ def html(spec, fmt, com_ticker=True):
         f["prod_y"] = f["t_y"] + f["t_size"] * 1.8 + (40 if story else 24)
     f["selo_y"] = f["prod_y"] + (260 if story else 90)
     W, H = f["W"], f["H"]
-    prod = spec.get("PRODUTO", "nenhum" if (spec.get("FOTO") or spec.get("CARTOES")) else "botijao")
+    prod = spec.get("PRODUTO", "nenhum" if (spec.get("FOTO") or spec.get("CARTOES") or spec.get("OPCOES")) else "botijao")
     prod_src = "" if prod == "nenhum" else (B64("templates/black-friday/botijao-real.png") if prod == "botijao" else B64(prod))
     foto_html = ""
     if spec.get("FOTO"):
@@ -107,6 +108,21 @@ def html(spec, fmt, com_ticker=True):
                           f'<div style="background:#FFD23F;color:#D90812;font-weight:900;font-size:{40 if story else 30}px;padding:6px 26px;border-radius:12px;'
                           f'text-transform:uppercase;letter-spacing:1px">{rot}</div>'
                           f'<div data-fit2 style="font-family:Anton;font-size:{150 if story else 100}px;line-height:1.05;margin-top:14px;white-space:nowrap">{val}</div></div>')
+    elif spec.get("OPCOES"):
+        # enquete: linhas com letra em círculo amarelo + opção (ex.: [["A","Maniçoba"], ...])
+        ops = spec["OPCOES"]
+        fy = f["prod_y"] + 10
+        livre = f["cta_y"] - fy - (50 if story else 34)
+        gap = 26 if story else 18
+        ch = (livre - gap * (len(ops) - 1)) / len(ops)
+        for i, (let, txt) in enumerate(ops):
+            y = fy + i * (ch + gap)
+            foto_html += (f'<div style="position:absolute;left:70px;right:70px;top:{y:.0f}px;height:{ch:.0f}px;border-radius:{ch/2:.0f}px;'
+                          f'background:linear-gradient(90deg,rgba(60,0,6,.92),rgba(20,0,3,.92));border:4px solid #E30B13;box-shadow:0 12px 30px rgba(0,0,0,.6);'
+                          f'display:flex;align-items:center;gap:30px;padding-left:{ch*0.12:.0f}px">'
+                          f'<div style="width:{ch*0.76:.0f}px;height:{ch*0.76:.0f}px;flex:none;border-radius:50%;background:#FFD23F;color:#D90812;'
+                          f'font-family:\'Archivo Black\';font-size:{ch*0.46:.0f}px;display:flex;align-items:center;justify-content:center">{let}</div>'
+                          f'<div style="font-family:Anton;font-size:{ch*0.5:.0f}px;letter-spacing:1px;white-space:nowrap">{txt}</div></div>')
     elif spec.get("INFO"):
         info = spec["INFO"]
         lh_ = 58 if story else 44
